@@ -1,0 +1,3 @@
+msg_id,timestamp,driver_name,driver_id,raw_text,is_work_related,parsed_status,load_status,origin,destination,dock,image_type,cargo_type,doc_ref_no,shipper_signed,receiver_signed,target_trip_id,db_action
+1001,2026-08-07 07:30:00,Sukwhan Yun,6619801377,300 상차 완료 e2f 출발,True,En Route,Loaded,300,e2f,,None,N/A,N/A,False,False,204,NEW_TRIP
+1002,2026-08-07 08:15:00,Sukwhan Yun,6619801377,e2f 도착 drop yard 06,True,Arrived,,,e2f,Yard 06,None,N/A,N/A,False,False,204,UPDATED_TRIP
